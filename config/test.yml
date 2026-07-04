@@ -6,7 +6,8 @@ test:
 
 save:
   feat_dir: ./decode/feat/se
-  wav_dir: ./decode/wav/se
+  # wav_dir: /mnt/data4/zhangjunan/ccf-aatc/data/train_v1/generated/llase-g1
+  wav_dir: /mnt/data4/zhangjunan/ccf-aatc/data/development_v1/generated/llase-g1
 
 task: SE #PLC,AEC,SS,TSE
 
@@ -18,4 +19,5 @@ nnet_conf:
   
 datareader:
   sample_rate: 16000
-  filename: /path/to/your/filelist
+  # filename: /mnt/workspace/zhangjunan/ccf-aatc/data/processing_scp/llase-g1.scp
+  filename: /mnt/workspace/zhangjunan/ccf-aatc/data/processing_scp_development/llase-g1.scp

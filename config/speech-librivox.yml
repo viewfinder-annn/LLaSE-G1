@@ -1,0 +1,24 @@
+test:
+  checkpoint: ./ckpt/model.pt.tar
+  use_cuda: True
+  infer_feat_too: True
+  inference_time: 1
+
+save:
+  # feat_dir: ./decode/feat/speech-librivox
+  # wav_dir: ./decode/wav/speech-librivox
+  feat_dir: ./decode/feat/dns2020-no_reverb
+  wav_dir: ./decode/wav/dns2020-no_reverb/enhanced
+
+task: SE #PLC,AEC,SS,TSE
+
+# LLaSE config
+nnet_conf:
+  d_model: 1024
+  nhead: 16
+  num_layers: 16
+  
+datareader:
+  sample_rate: 16000
+  # filename: ./config/speech-librivox.scp
+  filename: ./config/dns2020-no_reverb.scp

@@ -449,7 +449,7 @@ def run(args):
 
                     # Save the wav
                     target_path = os.path.join(wav_dir, egs["name"] + ".wav")
-                    print(target_path)
+                    # print(target_path)
                     sf.write(target_path , recon_1, sr)        
 
         # For next inference

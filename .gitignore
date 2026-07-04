@@ -1,0 +1,6 @@
+__pycache__/
+decode/
+
+ckpt/WavLM-Large.pt
+ckpt/model.pt.tar
+ckpt/codec_ckpt
